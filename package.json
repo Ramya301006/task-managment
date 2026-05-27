@@ -13,5 +13,13 @@
   "type": "commonjs",
   "dependencies": {
     "express": "^5.2.1"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ramya301006/task-managment.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Ramya301006/task-managment/issues"
+  },
+  "homepage": "https://github.com/Ramya301006/task-managment#readme"
 }
